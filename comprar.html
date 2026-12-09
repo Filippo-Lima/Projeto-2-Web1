@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingressos - Rock in Yapoatan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="esquerda">
+            <h1><a href="index.html">Rock in Yapoatan</a></h1>
+            <div class="info">
+                <h2>19, 20 e 21 de Março 2027</h2>
+                <p>Jaboatão dos Guararapes - PE</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="comprar.html" class="compre">Compre aqui</a>
+            <a href="beneficios.html">Ingressos</a>
+            <a href="programacao.html">Programação</a>
+        </nav>
+    </header>
+
+    <main class="compra">
+
+        <h2 class="titulos">Ingressos</h2>
+        <p class="compra-texto">Passe para os 3 dias de festival. Escolha o setor e a quantidade.</p>
+
+        <form action="index.html" method="get" onsubmit="alert('Compra realizada com sucesso!')">
+
+            <div class="ingressos">
+
+                <article class="ingresso ingresso-pista">
+                    <h3>Pista</h3>
+                    <p class="preco">R$ 350,00</p>
+                    <ul>
+                        <li>Acesso aos 3 dias</li>
+                        <li>Área em frente aos palcos</li>
+                    </ul>
+                    <label for="qtdPista">Quantidade</label>
+                    <input type="number" id="qtdPista" name="pista" min="0" value="0">
+                </article>
+
+                <article class="ingresso ingresso-comfort">
+                    <h3>Comfort</h3>
+                    <p class="preco">R$ 600,00</p>
+                    <ul>
+                        <li>Acesso aos 3 dias</li>
+                        <li>Banheiros e bar exclusivos</li>
+                    </ul>
+                    <label for="qtdComfort">Quantidade</label>
+                    <input type="number" id="qtdComfort" name="comfort" min="0" value="0">
+                </article>
+
+                <article class="ingresso ingresso-cabana">
+                    <h3>Cabana</h3>
+                    <p class="preco">R$ 1.200,00</p>
+                    <ul>
+                        <li>Acesso aos 3 dias</li>
+                        <li>Espaço reservado com garçom</li>
+                    </ul>
+                    <label for="qtdCabana">Quantidade</label>
+                    <input type="number" id="qtdCabana" name="cabana" min="0" value="0">
+                </article>
+
+                <article class="ingresso ingresso-lounge">
+                    <h3>Lounge</h3>
+                    <p class="preco">R$ 1.800,00</p>
+                    <ul>
+                        <li>Acesso aos 3 dias</li>
+                        <li>Open bar e buffet de petiscos</li>
+                    </ul>
+                    <label for="qtdLounge">Quantidade</label>
+                    <input type="number" id="qtdLounge" name="lounge" min="0" value="0">
+                </article>
+
+            </div>
+
+            <div class="dados-compra">
+                <h3>Seus dados</h3>
+
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="pagamento">Forma de pagamento</label>
+                <select id="pagamento" name="pagamento">
+                    <option value="pix">Pix</option>
+                    <option value="cartao">Cartão de crédito</option>
+                    <option value="boleto">Boleto</option>
+                </select>
+
+                <button type="submit">Finalizar compra</button>
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>Patrocínios</p>
+
+        <div class="logos">
+            <img src="imagens/ifpe_logo.png" alt="IFPE">
+            <img src="imagens/arch_linux.png" alt="Arch Linux">
+            <img src="imagens/Budweiser_Anheuser-Busch_logo.svg" alt="Budweiser">
+        </div>
+    </footer>
+
+</body>
+</html>
